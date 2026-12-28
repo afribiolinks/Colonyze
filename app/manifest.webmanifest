@@ -1,0 +1,23 @@
+{
+  "name": "Colonyze",
+  "short_name": "Colonyze",
+  "description": "Colonyze: a free colony counter for agar plates, with CFU/mL. From Afribiolink.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#022366",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

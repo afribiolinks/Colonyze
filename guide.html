@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>User guide | Colonyze</title>
+<meta name="description" content="How to count agar plate colonies with Colonyze: photos, counting area, detection, review, sample details, CFU/mL and reports.">
+<meta name="theme-color" content="#022366">
+<link rel="icon" href="assets/mark-64.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/mark-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="assets/mark-wide.png" width="212" height="160" alt="Afribiolink"><span><b>Colonyze</b><small>Afribiolink Academy</small></span></a>
+    <nav class="nav" aria-label="Main">
+      <a href="./" class="hide-sm">Introduction</a>
+      <a href="guide.html" aria-current="page">User guide</a>
+            <a class="btn primary small" href="app/">Open the counter</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="wrap guide">
+  <nav class="toc" aria-labelledby="tocH">
+    <h2 id="tocH">On this page</h2>
+    <ol>
+      <li><a href="#start">Before you start</a></li>
+      <li><a href="#photos">1 Photos</a></li>
+      <li><a href="#area">2 Counting area</a></li>
+      <li><a href="#detect">3 Detect</a></li>
+      <li><a href="#review">4 Review</a></li>
+      <li><a href="#details">5 Sample details</a></li>
+      <li><a href="#report">6 Report</a></li>
+      <li><a href="#ml">The ML map</a></li>
+      <li><a href="#teach">Teach the counter</a></li>
+      <li><a href="#install">Install on a phone</a></li>
+      <li><a href="#keys">Keyboard shortcuts</a></li>
+      <li><a href="#faq">Questions</a></li>
+    </ol>
+  </nav>
+
+  <article class="doc">
+    <section id="start">
+      <h1>User guide</h1>
+      <p class="lead">Colonyze runs in your web browser on a phone or a computer. There is nothing to install and no account to create: <a href="app/">open the counter</a> and add a plate photo.</p>
+      <h2>Before you start: taking a good photo</h2>
+      <p>The photo decides most of the accuracy. For each plate:</p>
+      <ul>
+        <li>Shoot straight down, with the whole dish in the frame and filling most of it.</li>
+        <li>Put the plate on a plain, dark, non-reflective surface. Avoid holding it in your hand.</li>
+        <li>Use even light from the side or above, and tilt slightly if the lid reflects the light.</li>
+        <li>Remove the lid if your protocol allows it, or wipe off condensation.</li>
+        <li>Keep pen marks and labels away from colonies, ideally on the edge of the base.</li>
+        <li>Plates with printed counting grids work, but plain plates count more accurately.</li>
+      </ul>
+    </section>
+
+    <section id="photos">
+      <h2><span class="n">1</span>Photos</h2>
+      <p>Add one photo per plate. On a phone choose <b>Take photo</b>; on any device choose <b>Choose photos</b>, drag images onto the page, or paste them. Counting starts straight away, and the plate list shows each plate's progress.</p>
+      <p>If the same photo is added twice, the second copy is skipped with a note, so a plate is never counted twice.</p>
+    </section>
+
+    <section id="area">
+      <h2><span class="n">2</span>Counting area</h2>
+      <p>The dashed outline is the area that is counted. It should sit just inside the agar edge.</p>
+      <ul>
+        <li>Drag inside the outline to move it.</li>
+        <li>Drag the blue handles to change its width and the orange handles to change its height (for tilted photos).</li>
+        <li>Plates where the edge was hard to find are flagged with a warning; check those first.</li>
+        <li>Use <b>Hide</b> to paint over pen marks, labels or bubbles. Nothing inside a hidden area is counted.</li>
+      </ul>
+    </section>
+
+    <section id="detect">
+      <h2><span class="n">3</span>Detect</h2>
+      <p>Each plate goes through seven detection stages, which you can watch. Counting runs on your device, so a plate takes a few seconds.</p>
+      <p>If colonies are missed or the wrong things are found, open <b>Detection settings</b>:</p>
+      <ul>
+        <li><b>Colony type</b>: coloured, lighter or darker than the agar. <em>Automatic</em> picks the one the models are most confident about.</li>
+        <li><b>Sensitivity</b>: lower it if agar or marks are counted; raise it if faint colonies are missed.</li>
+        <li><b>Colony sizes</b>: the smallest and largest colony to count.</li>
+      </ul>
+      <p>The plate is counted again after each change.</p>
+    </section>
+
+    <section id="review">
+      <h2><span class="n">4</span>Review</h2>
+      <p>This is where you make the count right. The automatic count is a starting point; always check it before reporting.</p>
+      <ul>
+        <li>With <b>+</b> (Add) selected, tap any colony that has no marker.</li>
+        <li>With <b>−</b> (Remove) selected, tap any ring that is not on a colony.</li>
+        <li><b>Undo</b> and <b>Redo</b> step through your changes.</li>
+        <li>Tap <b>Plate checked</b> when the count is right, and the next plate opens.</li>
+      </ul>
+      <h3>What the markers mean</h3>
+      <p>The plate shows only colonies until you choose more layers with <b>Show</b> (the eye button on the plate).</p>
+      <ul>
+        <li><span class="mk" style="border-color:#8B5CF6"></span><b>Detected colony.</b> A number such as ×3 means the counter estimates three touching colonies there (Show › Split colonies).</li>
+        <li><span class="mk" style="border-color:#FFB020"></span><b>Added by you</b> with +.</li>
+        <li><b>✕ Removed by you</b> with − (Show › Your removals). Tap the spot with + to put it back.</li>
+        <li><b>Set aside</b>: found but not counted, with the reason (low confidence, printed grid line, rim glare, streak). Show › Objects set aside; tap one with + to count it.</li>
+        <li><b>Tags W, P, D, G</b> on non-colony objects: W handwriting or label, P printed text or dots, D debris, dust or bubble, G glare.</li>
+      </ul>
+    </section>
+
+    <section id="details">
+      <h2><span class="n">5</span>Sample details</h2>
+      <p>For each plate enter the sample ID, the method, the dilution plated and the volume, plus the medium, incubation, date and who counted. Replicate plates of the same sample share a sample ID and are combined in the result.</p>
+      <p>When every plate is right, choose <b>Details are right for all plates</b>.</p>
+    </section>
+
+    <section id="report">
+      <h2><span class="n">6</span>Report</h2>
+      <h3>How the result is worked out</h3>
+      <ul>
+        <li><b>Spread or pour plate</b>: <span class="formula">CFU/mL = C ÷ (d × V)</span>, where C is the colony count, d the dilution plated (for example 10⁻⁶) and V the volume plated in mL. For solid samples choose <em>per g</em>; the dilution then includes the initial suspension (10 g in 90 mL = 10⁻¹).</li>
+        <li><b>Membrane filtration</b>: <span class="formula">CFU/100 mL = C × 100 ÷ (d × V)</span>, where V is the volume filtered in mL.</li>
+        <li><b>Count only</b>: colonies per plate, with no concentration.</li>
+      </ul>
+      <p>Example: 150 colonies on the 10⁻⁶ plate with 0.1 mL plated gives 150 ÷ (10⁻⁶ × 0.1) = 1.5 × 10⁹ CFU/mL.</p>
+      <h3>Reporting rule</h3>
+      <p>Several plates of one sample are combined using only the plates inside the countable range, as the weighted mean ΣC ÷ Σ(V × d) of ISO 7218. Choose the range: Classic 30–300, ISO 7218 10–300, FDA BAM 25–250, membrane filtration 20–80, or your own.</p>
+      <p>When no plate is in range, the result is still given but marked: “&lt; 100 CFU/mL” when every plate has no colonies, “(est.)” when the nearest plate is used as an estimate, and TNTC (too numerous to count) when every plate has too many. Results are rounded to two significant figures.</p>
+      <h3>Export</h3>
+      <ul>
+        <li><b>PDF report</b>: one page per sample with the result, plates, annotated photos, settings and a sign-off line.</li>
+        <li><b>Results CSV</b>, <b>Colony data CSV</b> and <b>Corrections log CSV</b>: open in Excel, Google Sheets or R. The corrections log records every colony you added or removed.</li>
+      </ul>
+    </section>
+
+    <section id="ml">
+      <h2>The ML map: a second count</h2>
+      <p>Choose <b>Show › ML map</b> (key <kbd>V</kbd>) to see in pink the pixels the machine-learning model calls colony. A bar above the plate gives the map's own colony count next to the counter's, for example “ML map: about 197 colonies; count: 175”.</p>
+      <ul>
+        <li>When the two numbers differ by more than a third, the plate is worth a closer look.</li>
+        <li>Colonies the map sees but the count does not are shown as dashed pink circles. In tests about 4 in 10 of these were real colonies, so look at each one: tap it with + to add it, or choose <b>Add all</b> and remove the wrong ones with −.</li>
+        <li>The bar's <b>Undo</b> takes back an <b>Add all</b>. Markers you removed are never suggested again.</li>
+        <li>On grid membranes the map follows the printed grid, so it makes no suggestions there.</li>
+      </ul>
+    </section>
+
+    <section id="teach">
+      <h2>Teach the counter</h2>
+      <p>Checked plates are labelled examples. Saving them to the training set lets the automatic count improve on plates like yours.</p>
+      <ol>
+        <li>In the Review step choose <b>Label</b> (key <kbd>L</kbd>) and pick a kind: handwriting, print, debris, glare or colony.</li>
+        <li>Tap objects of that kind. A marker on pen ink is removed and tagged; tap a tag again to clear it.</li>
+        <li>For large marks such as a whole word or a label, use the Hide brush and set <b>Marks are</b> to the right kind.</li>
+        <li>Save the plate as labelled (key <kbd>S</kbd>). Exported training packs include every label, so the models can be retrained on your plates.</li>
+      </ol>
+    </section>
+
+    <section id="install">
+      <h2>Install on a phone</h2>
+      <p>Open the counter in your phone's browser, then choose <b>Add to Home Screen</b> (Safari: the share button; Chrome: the ⋮ menu). It then opens like an app and works offline.</p>
+    </section>
+
+    <section id="keys">
+      <h2>Keyboard shortcuts</h2>
+      <div class="table-wrap">
+        <table>
+          <tbody>
+            <tr><td><kbd>+</kbd> or <kbd>A</kbd></td><td>Add tool</td><td><kbd>−</kbd> or <kbd>R</kbd></td><td>Remove tool</td></tr>
+            <tr><td><kbd>D</kbd></td><td>Adjust counting area</td><td><kbd>M</kbd></td><td>Show or hide markers</td></tr>
+            <tr><td><kbd>H</kbd></td><td>Hide brush on or off</td><td><kbd>E</kbd></td><td>Brush or eraser while hiding</td></tr>
+            <tr><td><kbd>L</kbd></td><td>Label tool (Review step)</td><td><kbd>V</kbd></td><td>ML map</td></tr>
+            <tr><td><kbd>[</kbd> <kbd>]</kbd></td><td>Zoom out, in</td><td><kbd>F</kbd></td><td>Fit plate</td></tr>
+            <tr><td><kbd>←</kbd> <kbd>→</kbd></td><td>Previous, next plate</td><td><kbd>S</kbd></td><td>Save as labelled</td></tr>
+            <tr><td><kbd>Ctrl</kbd> <kbd>Z</kbd></td><td>Undo</td><td><kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>Z</kbd></td><td>Redo</td></tr>
+            <tr><td><kbd>1</kbd>–<kbd>6</kbd></td><td>Go to step 1 to 6</td><td><kbd>N</kbd></td><td>Plate checked (Review step)</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="faq">
+      <h2>Questions</h2>
+      <details><summary>Do I need to install Python or anything else?</summary><p>No. The counter is a web page: open it in your browser, on a phone or a computer.</p></details>
+      <details><summary>Are my photos uploaded anywhere?</summary><p>No. All counting runs in your browser, and plates stay on your device until you export them.</p></details>
+      <details><summary>Colonies are missed. What can I do?</summary><p>Add them with +. If many are missed, raise the sensitivity or change the colony type in Detection settings, check the counting area covers the whole agar, and look at the ML map's suggestions.</p></details>
+      <details><summary>Pen marks or printed text are counted.</summary><p>Remove the rings with −, or paint over the marks with Hide so they are left out. Labelling them (key L) and saving the plate helps the counter learn.</p></details>
+      <details><summary>The plate is covered in growth.</summary><p>When colonies merge into a lawn, report the plate as TNTC and use a higher dilution; a count from a lawn is not reliable.</p></details>
+      <details><summary>How do I report a problem or suggest a feature?</summary><p>Write to <a href="mailto:contact@afribiolinks.com">contact@afribiolinks.com</a>. A screenshot of the plate helps.</p></details>
+    </section>
+  </article>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div>
+      <img class="logo" src="assets/afribiolink-logo.png" width="600" height="500" alt="Afribiolink Scientific">
+      <h3>Afribiolink Academy</h3>
+      <p>Colonyze is a project of Afribiolink Academy, part of Afribiolink Scientific.</p>
+      <p>© 2026 Afribiolink Scientific. All rights reserved. Free to use.</p>
+    </div>
+    <div>
+      <h3>Contact</h3>
+      <ul>
+        <li><a href="mailto:contact@afribiolinks.com">contact@afribiolinks.com</a></li>
+        <li><a href="https://afribiolinks.com">afribiolinks.com</a></li>
+      </ul>
+      <div class="social" aria-label="Afribiolink on social media">
+        <a href="https://www.linkedin.com/company/afribiolink" target="_blank" rel="noopener me" aria-label="Afribiolink on LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg></a>
+        <a href="https://x.com/afribiolink" target="_blank" rel="noopener me" aria-label="Afribiolink on X" title="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.9 1.15h3.68l-8.04 9.19L24 22.85h-7.41l-5.8-7.58-6.64 7.58H.46l8.6-9.83L0 1.15h7.6l5.24 6.93 6.06-6.93Zm-1.29 19.5h2.04L6.48 3.24H4.3l13.31 17.41Z"/></svg></a>
+        <a href="https://www.instagram.com/afribiolink" target="_blank" rel="noopener me" aria-label="Afribiolink on Instagram" title="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.42.56.22.96.48 1.38.9.42.42.68.82.9 1.38.17.43.37 1.06.42 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.42 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.43.17-1.06.37-2.23.42-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.42a3.7 3.7 0 0 1-1.38-.9 3.7 3.7 0 0 1-.9-1.38c-.17-.43-.37-1.06-.42-2.23C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85c.05-1.17.25-1.8.42-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.43-.17 1.06-.37 2.23-.42C8.42 2.17 8.8 2.16 12 2.16ZM12 0C8.74 0 8.33.01 7.05.07 5.78.13 4.9.33 4.14.63a5.9 5.9 0 0 0-2.12 1.38A5.9 5.9 0 0 0 .63 4.14c-.3.76-.5 1.64-.56 2.91C.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.27.26 2.15.56 2.91a5.9 5.9 0 0 0 1.38 2.13 5.9 5.9 0 0 0 2.13 1.38c.76.3 1.64.5 2.91.56C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c1.27-.06 2.15-.26 2.91-.56a6.15 6.15 0 0 0 3.51-3.51c.3-.76.5-1.64.56-2.91.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.06-1.27-.26-2.15-.56-2.91a5.9 5.9 0 0 0-1.38-2.12A5.9 5.9 0 0 0 19.86.63c-.76-.3-1.64-.5-2.91-.56C15.67.01 15.26 0 12 0Zm0 5.84A6.16 6.16 0 1 0 18.16 12 6.16 6.16 0 0 0 12 5.84ZM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8Zm6.41-10.85a1.44 1.44 0 1 0 0 2.88 1.44 1.44 0 0 0 0-2.88Z"/></svg></a>
+        <a href="https://www.facebook.com/afribiolink" target="_blank" rel="noopener me" aria-label="Afribiolink on Facebook" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.05V9.41c0-3.02 1.79-4.69 4.53-4.69 1.31 0 2.69.24 2.69.24v2.97h-1.52c-1.49 0-1.96.93-1.96 1.89v2.25h3.33l-.53 3.49h-2.8V24C19.61 23.1 24 18.1 24 12.07Z"/></svg></a>
+        <a href="https://www.youtube.com/@afribiolink" target="_blank" rel="noopener me" aria-label="Afribiolink on YouTube" title="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.5 6.2a3.02 3.02 0 0 0-2.12-2.14C19.5 3.55 12 3.55 12 3.55s-7.5 0-9.38.51A3.02 3.02 0 0 0 .5 6.2C0 8.09 0 12 0 12s0 3.91.5 5.8a3.02 3.02 0 0 0 2.12 2.14c1.88.51 9.38.51 9.38.51s7.5 0 9.38-.51a3.02 3.02 0 0 0 2.12-2.14c.5-1.89.5-5.8.5-5.8s0-3.91-.5-5.8ZM9.6 15.6V8.4l6.26 3.6-6.26 3.6Z"/></svg></a>
+      </div>
+    </div>
+    <div>
+      <h3>Colonyze</h3>
+      <ul>
+        <li><a href="app/">Open the counter</a></li>
+        <li><a href="./">Introduction</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
