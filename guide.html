@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>User guide | Colonyze</title>
-<meta name="description" content="How to count agar plate colonies with Colonyze: photos, counting area, detection, review, sample details, CFU/mL and reports.">
+<meta name="description" content="How to count agar plate colonies with Colonyze: add a photo, check the count, adjust the sensitivity, and get CFU/mL and a report.">
 <meta name="theme-color" content="#022366">
 <link rel="icon" href="assets/mark-64.png" type="image/png">
 <link rel="apple-touch-icon" href="assets/mark-192.png">
@@ -31,16 +31,14 @@
     <h2 id="tocH">On this page</h2>
     <ol>
       <li><a href="#start">Before you start</a></li>
-      <li><a href="#photos">1 Photos</a></li>
-      <li><a href="#area">2 Counting area</a></li>
-      <li><a href="#detect">3 Detect</a></li>
-      <li><a href="#review">4 Review</a></li>
-      <li><a href="#details">5 Sample details</a></li>
-      <li><a href="#report">6 Report</a></li>
-      <li><a href="#ml">The ML map</a></li>
-      <li><a href="#teach">Teach the counter</a></li>
+      <li><a href="#add">1 Add a photo</a></li>
+      <li><a href="#count">2 It counts</a></li>
+      <li><a href="#adjust">3 Adjust &amp; save</a></li>
+      <li><a href="#sensitivity">The sensitivity slider</a></li>
+      <li><a href="#report">CFU/mL &amp; report</a></li>
+      <li><a href="#many">Several plates at once</a></li>
       <li><a href="#install">Install on a phone</a></li>
-      <li><a href="#keys">Keyboard shortcuts</a></li>
+      <li><a href="#privacy">Your photos stay with you</a></li>
       <li><a href="#faq">Questions</a></li>
     </ol>
   </nav>
@@ -48,113 +46,79 @@
   <article class="doc">
     <section id="start">
       <h1>User guide</h1>
-      <p class="lead">Colonyze runs in your web browser on a phone or a computer. There is nothing to install and no account to create: <a href="app/">open the counter</a> and add a plate photo.</p>
+      <p class="lead">Colonyze runs in your web browser on a phone or a computer. There is nothing to install and no account to create: <a href="app/">open the counter</a>, add a photo of your plate, and it does the rest. Three taps, not a form.</p>
       <h2>Before you start: taking a good photo</h2>
       <p>The photo decides most of the accuracy. For each plate:</p>
       <ul>
         <li>Shoot straight down, with the whole dish in the frame and filling most of it.</li>
-        <li>Put the plate on a plain, dark, non-reflective surface. Avoid holding it in your hand.</li>
+        <li>Put the plate on a plain, dark, non-reflective surface rather than holding it in your hand.</li>
         <li>Use even light from the side or above, and tilt slightly if the lid reflects the light.</li>
         <li>Remove the lid if your protocol allows it, or wipe off condensation.</li>
         <li>Keep pen marks and labels away from colonies, ideally on the edge of the base.</li>
-        <li>Plates with printed counting grids work, but plain plates count more accurately.</li>
+        <li>Plain plates count more accurately than plates with printed counting grids.</li>
       </ul>
     </section>
 
-    <section id="photos">
-      <h2><span class="n">1</span>Photos</h2>
-      <p>Add one photo per plate. On a phone choose <b>Take photo</b>; on any device choose <b>Choose photos</b>, drag images onto the page, or paste them. Counting starts straight away, and the plate list shows each plate's progress.</p>
-      <p>If the same photo is added twice, the second copy is skipped with a note, so a plate is never counted twice.</p>
+    <section id="add">
+      <h2><span class="n">1</span>Add a photo</h2>
+      <p>On the opening screen choose <b>Take photo</b> on a phone, or <b>Choose photos</b> on any device. You can also drag an image onto the page or paste one. Photos can be JPEG or PNG.</p>
+      <p>You don't outline the dish, set a size, or pick a colony type. Colonyze finds the agar dish by itself and starts counting straight away.</p>
     </section>
 
-    <section id="area">
-      <h2><span class="n">2</span>Counting area</h2>
-      <p>The dashed outline is the area that is counted. It should sit just inside the agar edge.</p>
+    <section id="count">
+      <h2><span class="n">2</span>It counts</h2>
+      <p>A short progress bar shows while the plate is read on your device — a few seconds on a computer, a little longer on a phone. Then the plate appears with a <b>green ring on every colony</b> and the total in the top corner.</p>
+      <p>This automatic count is a good starting point. Always look it over before you report it: scan for colonies with no ring and rings that aren't on a colony, then fix them in the next step.</p>
+    </section>
+
+    <section id="adjust">
+      <h2><span class="n">3</span>Adjust &amp; save</h2>
+      <p>The bar under the plate has one control for corrections — a three-way switch:</p>
       <ul>
-        <li>Drag inside the outline to move it.</li>
-        <li>Drag the blue handles to change its width and the orange handles to change its height (for tilted photos).</li>
-        <li>Plates where the edge was hard to find are flagged with a warning; check those first.</li>
-        <li>Use <b>Hide</b> to paint over pen marks, labels or bubbles. Nothing inside a hidden area is counted.</li>
+        <li><b>View</b> — just look and pan, without changing anything.</li>
+        <li><b>+ Add</b> — tap any colony that has no ring to add it.</li>
+        <li><b>− Remove</b> — tap any ring that isn't on a colony to take it away.</li>
       </ul>
+      <p>The count in the corner updates as you tap. Your changes stick even if you move the sensitivity slider afterwards, so you can fine-tune first and tidy up by hand last.</p>
     </section>
 
-    <section id="detect">
-      <h2><span class="n">3</span>Detect</h2>
-      <p>Each plate goes through seven detection stages, which you can watch. Counting runs on your device, so a plate takes a few seconds.</p>
-      <p>If colonies are missed or the wrong things are found, open <b>Detection settings</b>:</p>
+    <section id="sensitivity">
+      <h2>The sensitivity slider</h2>
+      <p>One <b>Sensitivity</b> slider (1–10, starting at 6) controls how readily Colonyze marks something as a colony. It re-counts the plate as you move it.</p>
       <ul>
-        <li><b>Colony type</b>: coloured, lighter or darker than the agar. <em>Automatic</em> picks the one the models are most confident about.</li>
-        <li><b>Sensitivity</b>: lower it if agar or marks are counted; raise it if faint colonies are missed.</li>
-        <li><b>Colony sizes</b>: the smallest and largest colony to count.</li>
+        <li>Faint or small colonies being missed? <b>Raise</b> the sensitivity.</li>
+        <li>Agar texture, bubbles or marks being counted? <b>Lower</b> it.</li>
       </ul>
-      <p>The plate is counted again after each change.</p>
-    </section>
-
-    <section id="review">
-      <h2><span class="n">4</span>Review</h2>
-      <p>This is where you make the count right. The automatic count is a starting point; always check it before reporting.</p>
-      <ul>
-        <li>With <b>+</b> (Add) selected, tap any colony that has no marker.</li>
-        <li>With <b>−</b> (Remove) selected, tap any ring that is not on a colony.</li>
-        <li><b>Undo</b> and <b>Redo</b> step through your changes.</li>
-        <li>Tap <b>Plate checked</b> when the count is right, and the next plate opens.</li>
-      </ul>
-      <h3>What the markers mean</h3>
-      <p>The plate shows only colonies until you choose more layers with <b>Show</b> (the eye button on the plate).</p>
-      <ul>
-        <li><span class="mk" style="border-color:#8B5CF6"></span><b>Detected colony.</b> A number such as ×3 means the counter estimates three touching colonies there (Show › Split colonies).</li>
-        <li><span class="mk" style="border-color:#FFB020"></span><b>Added by you</b> with +.</li>
-        <li><b>✕ Removed by you</b> with − (Show › Your removals). Tap the spot with + to put it back.</li>
-        <li><b>Set aside</b>: found but not counted, with the reason (low confidence, printed grid line, rim glare, streak). Show › Objects set aside; tap one with + to count it.</li>
-        <li><b>Tags W, P, D, G</b> on non-colony objects: W handwriting or label, P printed text or dots, D debris, dust or bubble, G glare.</li>
-      </ul>
-    </section>
-
-    <section id="details">
-      <h2><span class="n">5</span>Sample details</h2>
-      <p>For each plate enter the sample ID, the method, the dilution plated and the volume, plus the medium, incubation, date and who counted. Replicate plates of the same sample share a sample ID and are combined in the result.</p>
-      <p>When every plate is right, choose <b>Details are right for all plates</b>.</p>
+      <p>Most plates sit comfortably between about 5 and 8. Set the slider so almost every colony has a ring, then use <b>+ Add</b> / <b>− Remove</b> for the last few rather than chasing a perfect slider position.</p>
     </section>
 
     <section id="report">
-      <h2><span class="n">6</span>Report</h2>
+      <h2>CFU/mL &amp; report</h2>
+      <p>Tap <b>CFU/mL &amp; report</b> to open the panel at the bottom. Choose the method and enter the numbers, and the result appears straight away:</p>
+      <ul>
+        <li><b>Method</b> — <em>Spread or pour plate</em>, <em>Membrane filtration</em>, or <em>Count only (CFU/plate)</em> if you just want the number of colonies.</li>
+        <li><b>Dilution (10^x)</b> — the dilution plated as the power of ten. For a 10⁻² dilution, enter <b>−2</b>.</li>
+        <li><b>Volume plated (mL)</b> — for example 0.1. For membrane filtration this becomes the volume filtered.</li>
+      </ul>
       <h3>How the result is worked out</h3>
       <ul>
-        <li><b>Spread or pour plate</b>: <span class="formula">CFU/mL = C ÷ (d × V)</span>, where C is the colony count, d the dilution plated (for example 10⁻⁶) and V the volume plated in mL. For solid samples choose <em>per g</em>; the dilution then includes the initial suspension (10 g in 90 mL = 10⁻¹).</li>
-        <li><b>Membrane filtration</b>: <span class="formula">CFU/100 mL = C × 100 ÷ (d × V)</span>, where V is the volume filtered in mL.</li>
-        <li><b>Count only</b>: colonies per plate, with no concentration.</li>
+        <li><b>Spread or pour plate:</b> <span class="formula">CFU/mL = C ÷ (d × V)</span>, where C is the colony count, d the dilution (e.g. 10⁻⁶) and V the volume in mL. Example: 150 colonies at 10⁻⁶ with 0.1 mL plated gives 150 ÷ (10⁻⁶ × 0.1) = 1.5 × 10⁹ CFU/mL.</li>
+        <li><b>Membrane filtration:</b> <span class="formula">CFU/100 mL = C × 100 ÷ (d × V)</span>, with V the volume filtered in mL.</li>
+        <li><b>Count only:</b> the number of colonies on the plate, with no concentration.</li>
       </ul>
-      <p>Example: 150 colonies on the 10⁻⁶ plate with 0.1 mL plated gives 150 ÷ (10⁻⁶ × 0.1) = 1.5 × 10⁹ CFU/mL.</p>
-      <h3>Reporting rule</h3>
-      <p>Several plates of one sample are combined using only the plates inside the countable range, as the weighted mean ΣC ÷ Σ(V × d) of ISO 7218. Choose the range: Classic 30–300, ISO 7218 10–300, FDA BAM 25–250, membrane filtration 20–80, or your own.</p>
-      <p>When no plate is in range, the result is still given but marked: “&lt; 100 CFU/mL” when every plate has no colonies, “(est.)” when the nearest plate is used as an estimate, and TNTC (too numerous to count) when every plate has too many. Results are rounded to two significant figures.</p>
-      <h3>Export</h3>
+      <p>Results are rounded to two significant figures.</p>
+      <h3>Save your work</h3>
       <ul>
-        <li><b>PDF report</b>: one page per sample with the result, plates, annotated photos, settings and a sign-off line.</li>
-        <li><b>Results CSV</b>, <b>Colony data CSV</b> and <b>Corrections log CSV</b>: open in Excel, Google Sheets or R. The corrections log records every colony you added or removed.</li>
+        <li><b>Save PDF report</b> — one page with the annotated plate, the count, the CFU/mL result, the settings and the date.</li>
+        <li><b>Save image</b> — the plate photo with the rings drawn on, as a PNG.</li>
+        <li><b>Save CSV</b> — the count and result for each plate, to open in Excel, Google Sheets or R.</li>
       </ul>
+      <p class="note-box">Downloads work on the live site and when Colonyze is installed as an app. They are blocked only inside a locked-down preview window.</p>
     </section>
 
-    <section id="ml">
-      <h2>The ML map: a second count</h2>
-      <p>Choose <b>Show › ML map</b> (key <kbd>V</kbd>) to see in pink the pixels the machine-learning model calls colony. A bar above the plate gives the map's own colony count next to the counter's, for example “ML map: about 197 colonies; count: 175”.</p>
-      <ul>
-        <li>When the two numbers differ by more than a third, the plate is worth a closer look.</li>
-        <li>Colonies the map sees but the count does not are shown as dashed pink circles. In tests about 4 in 10 of these were real colonies, so look at each one: tap it with + to add it, or choose <b>Add all</b> and remove the wrong ones with −.</li>
-        <li>The bar's <b>Undo</b> takes back an <b>Add all</b>. Markers you removed are never suggested again.</li>
-        <li>On grid membranes the map follows the printed grid, so it makes no suggestions there.</li>
-      </ul>
-    </section>
-
-    <section id="teach">
-      <h2>Teach the counter</h2>
-      <p>Checked plates are labelled examples. Saving them to the training set lets the automatic count improve on plates like yours.</p>
-      <ol>
-        <li>In the Review step choose <b>Label</b> (key <kbd>L</kbd>) and pick a kind: handwriting, print, debris, glare or colony.</li>
-        <li>Tap objects of that kind. A marker on pen ink is removed and tagged; tap a tag again to clear it.</li>
-        <li>For large marks such as a whole word or a label, use the Hide brush and set <b>Marks are</b> to the right kind.</li>
-        <li>Save the plate as labelled (key <kbd>S</kbd>). Exported training packs include every label, so the models can be retrained on your plates.</li>
-      </ol>
+    <section id="many">
+      <h2>Several plates at once</h2>
+      <p>Add more than one photo and each becomes a thumbnail along the bottom. Tap a thumbnail to open that plate; tap the <b>+</b> thumbnail (or <b>Add more photos</b>) to bring in more. Each plate keeps its own count, sensitivity and corrections, and all of them appear in the CSV and the report.</p>
     </section>
 
     <section id="install">
@@ -162,31 +126,18 @@
       <p>Open the counter in your phone's browser, then choose <b>Add to Home Screen</b> (Safari: the share button; Chrome: the ⋮ menu). It then opens like an app and works offline.</p>
     </section>
 
-    <section id="keys">
-      <h2>Keyboard shortcuts</h2>
-      <div class="table-wrap">
-        <table>
-          <tbody>
-            <tr><td><kbd>+</kbd> or <kbd>A</kbd></td><td>Add tool</td><td><kbd>−</kbd> or <kbd>R</kbd></td><td>Remove tool</td></tr>
-            <tr><td><kbd>D</kbd></td><td>Adjust counting area</td><td><kbd>M</kbd></td><td>Show or hide markers</td></tr>
-            <tr><td><kbd>H</kbd></td><td>Hide brush on or off</td><td><kbd>E</kbd></td><td>Brush or eraser while hiding</td></tr>
-            <tr><td><kbd>L</kbd></td><td>Label tool (Review step)</td><td><kbd>V</kbd></td><td>ML map</td></tr>
-            <tr><td><kbd>[</kbd> <kbd>]</kbd></td><td>Zoom out, in</td><td><kbd>F</kbd></td><td>Fit plate</td></tr>
-            <tr><td><kbd>←</kbd> <kbd>→</kbd></td><td>Previous, next plate</td><td><kbd>S</kbd></td><td>Save as labelled</td></tr>
-            <tr><td><kbd>Ctrl</kbd> <kbd>Z</kbd></td><td>Undo</td><td><kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>Z</kbd></td><td>Redo</td></tr>
-            <tr><td><kbd>1</kbd>–<kbd>6</kbd></td><td>Go to step 1 to 6</td><td><kbd>N</kbd></td><td>Plate checked (Review step)</td></tr>
-          </tbody>
-        </table>
-      </div>
+    <section id="privacy">
+      <h2>Your photos stay with you</h2>
+      <p>All of the counting runs inside your browser. Your plate photos are never uploaded to a server — they stay on your device until you choose to save a report, image or CSV.</p>
     </section>
 
     <section id="faq">
       <h2>Questions</h2>
-      <details><summary>Do I need to install Python or anything else?</summary><p>No. The counter is a web page: open it in your browser, on a phone or a computer.</p></details>
+      <details><summary>Do I need to install Python or anything else?</summary><p>No. Colonyze is a web page: open it in your browser, on a phone or a computer.</p></details>
       <details><summary>Are my photos uploaded anywhere?</summary><p>No. All counting runs in your browser, and plates stay on your device until you export them.</p></details>
-      <details><summary>Colonies are missed. What can I do?</summary><p>Add them with +. If many are missed, raise the sensitivity or change the colony type in Detection settings, check the counting area covers the whole agar, and look at the ML map's suggestions.</p></details>
-      <details><summary>Pen marks or printed text are counted.</summary><p>Remove the rings with −, or paint over the marks with Hide so they are left out. Labelling them (key L) and saving the plate helps the counter learn.</p></details>
-      <details><summary>The plate is covered in growth.</summary><p>When colonies merge into a lawn, report the plate as TNTC and use a higher dilution; a count from a lawn is not reliable.</p></details>
+      <details><summary>Some colonies are missed. What can I do?</summary><p>Raise the sensitivity slider, then add any that are still missed with <b>+ Add</b>.</p></details>
+      <details><summary>Pen marks or bubbles are being counted.</summary><p>Lower the sensitivity, then remove any stray rings with <b>− Remove</b>. Keeping labels on the rim of the base helps in the first place.</p></details>
+      <details><summary>The plate is covered in growth.</summary><p>When colonies merge into a lawn, the plate is too numerous to count (TNTC) — use a higher dilution. A count from a lawn is not reliable.</p></details>
       <details><summary>How do I report a problem or suggest a feature?</summary><p>Write to <a href="mailto:contact@afribiolinks.com">contact@afribiolinks.com</a>. A screenshot of the plate helps.</p></details>
     </section>
   </article>
